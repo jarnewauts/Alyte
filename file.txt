@@ -1,0 +1,5 @@
+index.html
+product.html
+styles.css
+assets/ (folder)
+README.md
